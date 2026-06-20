@@ -32,6 +32,9 @@ jobs:
 
      run: npm install
 
+   - name: Run Unit Tests
+     run: npm test
+
    # Step C: The Ultimate Test - Does our Dockerfile actually compile?
 
    - name: Test Docker Build
